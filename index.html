@@ -2,7 +2,12 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#edf6ff"><meta name="description" content="DALZON WIFI — plateforme de gestion et de services de connectivité.">
+<meta name="theme-color" content="#07111f">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./icon.svg">
+<link rel="apple-touch-icon" href="./icon.svg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="description" content="DALZON WIFI — plateforme de gestion et de services de connectivité.">
 <title>DALZON WIFI — Connectivité intelligente</title>
 <style>
 :root{--bg:#071426;--panel:#0d2038;--panel2:#102944;--line:rgba(177,211,244,.13);--text:#edf6ff;--muted:#9bb1c9;--blue:#54b8ff;--cyan:#8be0ff;--good:#55d6a2;--warn:#ffc76b;--shadow:0 18px 55px rgba(0,0,0,.24)}
@@ -41,6 +46,30 @@ body{background:radial-gradient(ellipse at 12% 0%,rgba(104,204,255,.30),transpar
 @media(max-width:760px){.top{height:62px;padding:0 15px}.menuBtn{display:none}.content{padding:17px 14px 120px}.bottomnav{bottom:max(9px,env(safe-area-inset-bottom));width:calc(100% - 18px);border-radius:21px}.bottomnav button{min-height:50px;font-size:9px}.hero{border-radius:22px}.appcard{min-height:160px}}
 
 .svgico{width:21px;height:21px;display:inline-block;vertical-align:middle;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.appicon .svgico{width:23px;height:23px}.speedbox{margin:0 0 18px;padding:22px;border:1px solid rgba(255,255,255,.96);border-radius:20px;background:linear-gradient(135deg,rgba(255,255,255,.82),rgba(221,243,255,.72));box-shadow:0 14px 36px rgba(54,111,151,.11);backdrop-filter:blur(20px) saturate(160%)}.speedbox h3{margin:0 0 7px;color:#173b57}.speedbox p{margin:0 0 14px;color:#58758c;font-size:13px}.speedactions{display:flex;flex-wrap:wrap;gap:10px}.speedhint{font-size:11px!important;color:#728ca1!important;margin-top:12px!important}
+
+/* DALZON APP SYSTEM — BLUE NIGHT / CYAN GLASS */
+:root{--bg:#07111f;--panel:rgba(13,31,49,.84);--panel2:rgba(17,42,64,.92);--line:rgba(125,211,252,.17);--text:#eff9ff;--muted:#a4bdd1;--blue:#38bdf8;--cyan:#a5f3fc;--good:#4adeb3;--warn:#fbbf64;--shadow:0 18px 55px rgba(0,0,0,.28)}
+body{background:radial-gradient(ellipse at 12% 0%,rgba(14,165,233,.2),transparent 35%),radial-gradient(ellipse at 90% 25%,rgba(8,145,178,.16),transparent 38%),linear-gradient(135deg,#07111f,#0a1c30 58%,#071321)!important;color:#eff9ff!important}
+.top{background:rgba(7,17,31,.78)!important;border-bottom:1px solid rgba(125,211,252,.16)!important}
+.crumb,.status{color:#a4bdd1!important}.crumb b{color:#eff9ff!important}.avatar{background:linear-gradient(145deg,#b7f3ff,#38bdf8)!important;color:#062039!important}
+.brandmark{background:linear-gradient(145deg,#b7f3ff,#38bdf8 60%,#0284c7)!important;color:#062039!important;box-shadow:0 8px 28px rgba(56,189,248,.3)!important}
+.hero{background:radial-gradient(ellipse at 85% 15%,rgba(14,116,144,.25),transparent 42%),linear-gradient(125deg,rgba(17,53,82,.96),rgba(7,25,43,.96) 62%,rgba(9,39,61,.94))!important;border:1px solid rgba(125,211,252,.2)!important;box-shadow:0 22px 60px rgba(0,0,0,.28)!important}
+.hero h1{color:#f0f9ff!important}.hero p{color:#b7cde0!important}
+.metric,.appcard,.panel{background:linear-gradient(145deg,rgba(16,42,65,.92),rgba(8,26,44,.95))!important;border-color:rgba(125,211,252,.16)!important;color:#eff9ff!important;box-shadow:0 12px 34px rgba(0,0,0,.22)!important}
+.metric .label,.appcard p,.panel p,.sectionhead p,.pageintro p{color:#a4bdd1!important}
+.appicon{background:linear-gradient(145deg,rgba(56,189,248,.22),rgba(2,132,199,.12))!important;color:#7dd3fc!important;border:1px solid rgba(125,211,252,.18)}
+.btn{background:rgba(15,43,66,.88)!important;border-color:rgba(125,211,252,.2)!important;color:#eaf8ff!important}
+.btn.primary{background:linear-gradient(120deg,#a5f3fc,#38bdf8 58%,#0284c7)!important;color:#052039!important;border:0!important;box-shadow:0 9px 28px rgba(56,189,248,.2)!important}
+.field input,.field select,.field textarea,.result{background:rgba(5,19,33,.8)!important;border-color:rgba(125,211,252,.2)!important;color:#eff9ff!important}
+.module ul{color:#b5cde0!important}.notice{background:rgba(105,73,24,.2)!important;border-color:rgba(251,191,100,.22)!important;color:#f6d69a!important}
+.sidefoot{background:rgba(13,35,55,.8)!important;border-color:rgba(125,211,252,.16)!important}.sidefoot p{color:#a4bdd1!important}
+.bottomnav{background:rgba(6,20,35,.91)!important;border-color:rgba(125,211,252,.22)!important;box-shadow:0 14px 44px rgba(0,0,0,.48),inset 0 1px rgba(255,255,255,.07)!important}
+.bottomnav button{color:#a9c6da!important}.bottomnav button span:first-child{color:#7dd3fc!important}
+.bottomnav button.active{color:#f0f9ff!important;background:linear-gradient(145deg,rgba(56,189,248,.24),rgba(14,165,233,.09))!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important}
+.svgico{stroke:currentColor!important}
+.footer{color:#8ca9c0!important}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
+
 </style>
 </head>
 <body>
@@ -166,6 +195,7 @@ document.getElementById('runDiag').onclick=()=>{const online=navigator.onLine,c=
 document.getElementById('startSpeedTest').onclick=async()=>{const btn=document.getElementById('startSpeedTest'),state=document.getElementById('speedState'),log=document.getElementById('speedLog');if(!navigator.onLine){state.textContent='Hors ligne';log.textContent='Aucune connexion Internet détectée.';return}btn.disabled=true;btn.textContent='Test en cours…';state.textContent='En cours';log.textContent='Mesure de la latence…';for(const id of ['speedPing','speedDown','speedUp'])document.getElementById(id).textContent='…';const base='https://speed.cloudflare.com';try{const pings=[];for(let i=0;i<3;i++){const t=performance.now();const res=await fetch(base+'/cdn-cgi/trace?dalzon='+Date.now()+'-'+i,{cache:'no-store',mode:'cors'});if(!res.ok)throw new Error('Serveur de mesure inaccessible');await res.text();pings.push(performance.now()-t)}const ping=pings.reduce((a,b)=>a+b,0)/pings.length;document.getElementById('speedPing').textContent=Math.round(ping);log.textContent='Latence mesurée. Téléchargement en cours…';const bytes=5000000,t1=performance.now(),down=await fetch(base+'/__down?bytes='+bytes+'&cacheBust='+Date.now(),{cache:'no-store',mode:'cors'});if(!down.ok)throw new Error('Téléchargement de mesure impossible');const data=await down.arrayBuffer(),dt=(performance.now()-t1)/1000,downMbps=(data.byteLength*8/1000000)/dt;document.getElementById('speedDown').textContent=downMbps.toFixed(2);log.textContent='Téléchargement mesuré. Envoi en cours…';const uploadBytes=1000000,buf=new Uint8Array(uploadBytes);for(let off=0;off<buf.length;off+=65536)crypto.getRandomValues(buf.subarray(off,Math.min(off+65536,buf.length)));const t2=performance.now(),up=await fetch(base+'/__up?cacheBust='+Date.now(),{method:'POST',body:buf,cache:'no-store',mode:'cors'});if(!up.ok)throw new Error('Envoi de mesure impossible');await up.text();const ut=(performance.now()-t2)/1000,upMbps=(uploadBytes*8/1000000)/ut;document.getElementById('speedUp').textContent=upMbps.toFixed(2);state.textContent='Terminé';document.getElementById('speedDetails').textContent='Mesure terminée';log.textContent='Test terminé : latence moyenne '+Math.round(ping)+' ms, téléchargement '+downMbps.toFixed(2)+' Mbps, envoi '+upMbps.toFixed(2)+' Mbps. Mesure effectuée à '+new Date().toLocaleTimeString('fr-FR')+'.'}catch(err){state.textContent='Erreur';document.getElementById('speedDetails').textContent='Test non terminé';log.textContent='Le test intégré n’a pas pu contacter le serveur de mesure ('+err.message+'). Vérifiez Internet ou utilisez le test Cloudflare dans une nouvelle page.'; }finally{btn.disabled=false;btn.textContent='Recommencer le test complet'}};
 const originalPrepare=prepare;prepare=function(id,subject,lines){originalPrepare(id,subject,lines);const db=readStore();db.requests.push({subject,lines,createdAt:new Date().toISOString()});writeStore(db)};
 renderHotspots();
+if('serviceWorker' in navigator && location.protocol==='https:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(err=>console.warn('PWA non activée',err)));}
 
 </script>
 </body></html>
